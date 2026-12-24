@@ -7,8 +7,7 @@ Newest first. Entries under **History** describe earlier states and are supersed
 - IRIs: base `https://taxonomy.fairmat-nfdi.eu/vocab/` (`tax:`), ontology IRI `https://taxonomy.fairmat-nfdi.eu/vocab`.
 - `main.ttl`: taxonomy + representation module + **140 bindings** from the reviewed HasRepresentation_Adhoc sheet, all mapped fully (30 rows remain unmapped, see the discussions below).
 - Representation types: Scalar, Vector, Tensor2, 1Dmap, Spectrum, TimeSeries, 2Dmap, 3Dmap, 4Dmap, **ElementList**.
-- Deprecated taxonomy classes: MagneticHysteresis, Photoluminescence, Grain, Morphology, ParticleShape.
-- Removed taxonomy class: SpectroscopicProperty (Spectra re-parented to MaterialProperty).
+- Deprecated taxonomy classes: MagneticHysteresis, Photoluminescence, Grain, Morphology, ParticleShape, **SpectroscopicProperty** (Spectra stays re-parented to MaterialProperty).
 - Scalar-or-tensor properties (13): two-IRI approach decided; IRIs not created yet (TBD).
 - Signal and axis carry `qudt:hasQuantityKind` (via `rep:HasComponentQuantityKind`); a taxonomy class gets the kinds of its signal and all axes (chain via `rep:HasComponent`).
 - Quantity kinds: 42 in the module (41 QUDT, 1 local `fqk:CryoscopicConstant`), 45 in the distinctness list of `main.ttl`.
@@ -26,6 +25,17 @@ Every IRI starting with `http://fairmat-nfdi.eu/taxonomy` now starts with `https
 | ontology (module) | `http://fairmat-nfdi.eu/taxonomy/representation` | `https://taxonomy.fairmat-nfdi.eu/vocab/representation` |
 
 Older entries below keep the IRIs of their time.
+
+## SpectroscopicProperty deprecated instead of removed, 2026-12-24
+
+Removing the class made its IRI dangle for anyone who referred to it. It is now back as a class, marked like the other deprecated classes, so the IRI resolves again but is flagged as not to be used.
+
+| Item | Before | After |
+|---|---|---|
+| `tax:SpectroscopicProperty` | commented out (0 triples) | class ⊑ MaterialProperty with label and comment, `owl:deprecated true`, `skos:historyNote` |
+| `tax:Spectra` | ⊑ MaterialProperty | unchanged |
+
+Named-triple diff of `main.ttl`: 6 triples added (type, label, comment, parent, deprecated flag, history note), none removed. The entry below describes the removal this supersedes.
 
 ## SpectroscopicProperty removed; scalar-or-tensor decision recorded, 2026-10-27
 
