@@ -1,6 +1,6 @@
 # FAIRmat Representation Module
 
-`representation.ttl` · ontology IRI `http://fairmat-nfdi.eu/taxonomy/representation`
+`representation.ttl` · ontology IRI `https://taxonomy.fairmat-nfdi.eu/vocab/representation`
 
 ## 1. Brief
 
@@ -19,12 +19,12 @@ The module defines no units and doesn't depend on the RDF Data Cube (qb) vocabul
 
 | Prefix | Namespace | Role |
 |---|---|---|
-| `rep:` | `http://fairmat-nfdi.eu/taxonomy/representation#` | this module |
-| `tax:` | `http://fairmat-nfdi.eu/taxonomy/` | FAIRmat taxonomy (`main.ttl`) |
+| `rep:` | `https://taxonomy.fairmat-nfdi.eu/vocab/representation#` | this module |
+| `tax:` | `https://taxonomy.fairmat-nfdi.eu/vocab/` | FAIRmat taxonomy (`main.ttl`) |
 | `qudt:` | `http://qudt.org/schema/qudt/` | QUDT schema (current, version-free) |
 | `qk:` | `http://qudt.org/vocab/quantitykind/` | QUDT quantity kinds (v3.5.2) |
 | `qkdv:` | `http://qudt.org/vocab/dimensionvector/` | QUDT dimension vectors (v3.5.2) |
-| `fqk:` | `http://fairmat-nfdi.eu/taxonomy/quantitykind/` | local FAIRmat quantity kinds (not in QUDT) |
+| `fqk:` | `https://taxonomy.fairmat-nfdi.eu/vocab/quantitykind/` | local FAIRmat quantity kinds (not in QUDT) |
 | `table:` | `http://www.daml.org/2003/01/periodictable/PeriodicTable#` | DAML Periodic Table: chemical elements (`table:Element` declared, not imported) |
 | `owl:`, `rdfs:`, `rdf:`, `xsd:`, `skos:` | standard W3C namespaces | — |
 

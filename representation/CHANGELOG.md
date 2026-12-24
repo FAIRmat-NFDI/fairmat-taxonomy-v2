@@ -2,8 +2,9 @@
 
 Newest first. Entries under **History** describe earlier states and are superseded where noted.
 
-## Current state (2026-10-27)
+## Current state (2026-12-24)
 
+- IRIs: base `https://taxonomy.fairmat-nfdi.eu/vocab/` (`tax:`), ontology IRI `https://taxonomy.fairmat-nfdi.eu/vocab`.
 - `main.ttl`: taxonomy + representation module + **140 bindings** from the reviewed HasRepresentation_Adhoc sheet, all mapped fully (30 rows remain unmapped, see the discussions below).
 - Representation types: Scalar, Vector, Tensor2, 1Dmap, Spectrum, TimeSeries, 2Dmap, 3Dmap, 4Dmap, **ElementList**.
 - Deprecated taxonomy classes: MagneticHysteresis, Photoluminescence, Grain, Morphology, ParticleShape.
@@ -11,6 +12,20 @@ Newest first. Entries under **History** describe earlier states and are supersed
 - Scalar-or-tensor properties (13): two-IRI approach decided; IRIs not created yet (TBD).
 - Signal and axis carry `qudt:hasQuantityKind` (via `rep:HasComponentQuantityKind`); a taxonomy class gets the kinds of its signal and all axes (chain via `rep:HasComponent`).
 - Quantity kinds: 42 in the module (41 QUDT, 1 local `fqk:CryoscopicConstant`), 45 in the distinctness list of `main.ttl`.
+
+## IRIs moved to the published vocabulary, 2026-12-24
+
+Every IRI starting with `http://fairmat-nfdi.eu/taxonomy` now starts with `https://taxonomy.fairmat-nfdi.eu/vocab`, so each term's IRI is its page under `/vocab`. Only the IRIs change; the triples are the same (`main.ttl` 4190, `representation.ttl` 610, checked as isomorphic after the mapping).
+
+| Item | Before | After |
+|---|---|---|
+| `tax:` | `http://fairmat-nfdi.eu/taxonomy/` | `https://taxonomy.fairmat-nfdi.eu/vocab/` |
+| `rep:` | `http://fairmat-nfdi.eu/taxonomy/representation#` | `https://taxonomy.fairmat-nfdi.eu/vocab/representation#` |
+| `fqk:` | `http://fairmat-nfdi.eu/taxonomy/quantitykind/` | `https://taxonomy.fairmat-nfdi.eu/vocab/quantitykind/` |
+| ontology (`main.ttl`) | `http://fairmat-nfdi.eu/taxonomy` | `https://taxonomy.fairmat-nfdi.eu/vocab` |
+| ontology (module) | `http://fairmat-nfdi.eu/taxonomy/representation` | `https://taxonomy.fairmat-nfdi.eu/vocab/representation` |
+
+Older entries below keep the IRIs of their time.
 
 ## SpectroscopicProperty removed; scalar-or-tensor decision recorded, 2026-10-27
 

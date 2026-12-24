@@ -1,9 +1,9 @@
-@prefix rep:  <http://fairmat-nfdi.eu/taxonomy/representation#> .
-@prefix tax:  <http://fairmat-nfdi.eu/taxonomy/> .
+@prefix rep:  <https://taxonomy.fairmat-nfdi.eu/vocab/representation#> .
+@prefix tax:  <https://taxonomy.fairmat-nfdi.eu/vocab/> .
 @prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix qk:   <http://qudt.org/vocab/quantitykind/> .
 @prefix qkdv: <http://qudt.org/vocab/dimensionvector/> .
-@prefix fqk:  <http://fairmat-nfdi.eu/taxonomy/quantitykind/> .
+@prefix fqk:  <https://taxonomy.fairmat-nfdi.eu/vocab/quantitykind/> .
 @prefix table: <http://www.daml.org/2003/01/periodictable/PeriodicTable#> .
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
 @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -11,7 +11,7 @@
 @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-<http://fairmat-nfdi.eu/taxonomy/representation> a owl:Ontology ;
+<https://taxonomy.fairmat-nfdi.eu/vocab/representation> a owl:Ontology ;
     rdfs:comment "FAIRmat representation module. A taxonomy property is bound to a representation type (Scalar, Vector, Tensor2, 1Dmap, Spectrum, TimeSeries, 2Dmap, 3Dmap, 4Dmap, ElementList) through rep:HasRepresentation. The representation has one signal (rep:HasSignal) and any number of axes (rep:HasAxis); signal and axes carry their physical quantity kind through rep:HasComponentQuantityKind (range qudt:QuantityKind, QUDT 3.5.2; sub-property of qudt:hasQuantityKind). The material property has the quantity kinds of its signal and axes (property chain). Axes are identified by rep:AxisIndex and rep:AxisLabel. A rep:ElementList lists chemical elements (rep:HasChemicalElement, range table:Element) and has no signal, axis or quantity kind. No unit handling is defined in this module."@en .
 
 #################################################################
@@ -518,7 +518,7 @@ fqk:CryoscopicConstant a owl:NamedIndividual, qudt:QuantityKind ;
     qudt:latexDefinition "$K_f = \\Delta T_f / b$" ;
     skos:related qk:ThermodynamicTemperature, qk:MolalityOfSolute ;
     skos:note "Local FAIRmat quantity kind (not in QUDT 3.5.2). Dimension A-1·M1·H1; QUDT 3.5.2 has no dimension-vector individual for it, so the ratio is given by numerator and denominator."@en ;
-    rdfs:isDefinedBy <http://fairmat-nfdi.eu/taxonomy/representation> .
+    rdfs:isDefinedBy <https://taxonomy.fairmat-nfdi.eu/vocab/representation> .
 
 # QUDT dimension vectors referenced above (declared, not redefined).
 qkdv:A0E0L-0dot5I0M1H0T-2D0 a owl:NamedIndividual, qudt:QuantityKindDimensionVector ;
