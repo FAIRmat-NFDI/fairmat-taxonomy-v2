@@ -834,8 +834,8 @@ The module was checked with the HermiT reasoner, together with test bindings. Th
 | Parent class | 1 |
 | Contradicts class description | 1 |
 
-**SpectroscopicProperty.** Deprecated rather than removed, so its IRI still resolves. Its only former subclass, Spectra, sits directly under MaterialProperty.
+**SpectroscopicProperty and Spectra.** Deprecated rather than removed, so their IRIs still resolve. Spectra, SpectroscopicProperty's only former subclass, sits directly under MaterialProperty.
 
-**Deprecated taxonomy classes.** MagneticHysteresis, Photoluminescence, Grain, Morphology, ParticleShape and SpectroscopicProperty carry `owl:deprecated true` and a `skos:historyNote` (block `DEPRECATED TAXONOMY CLASSES` at the end of `main.ttl`). They keep their IRIs and have no binding.
+**Deprecated taxonomy classes.** MagneticHysteresis, Photoluminescence, Grain, Morphology, ParticleShape, SpectroscopicProperty and Spectra carry `owl:deprecated true` and a `skos:historyNote` (block `DEPRECATED TAXONOMY CLASSES` at the end of `main.ttl`). They keep their IRIs and have no binding.
 
 The full list, the mapping rules, the unmapped rows and the open points are in `CHANGELOG.md`.
