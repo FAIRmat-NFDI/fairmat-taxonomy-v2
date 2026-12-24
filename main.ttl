@@ -794,7 +794,7 @@
 
 <http://fairmat-nfdi.eu/taxonomy/Spectra> a owl:Class ;
     rdfs:comment "Intensity of a signal with respect to a continuous variable (typically energies or wavelengths) that describes the interaction of the material with an incoming electromagnetic wave."@en ;
-    rdfs:subClassOf <http://fairmat-nfdi.eu/taxonomy/MaterialProperty> ;   # was SpectroscopicProperty (deprecated)
+    rdfs:subClassOf <http://fairmat-nfdi.eu/taxonomy/MaterialProperty> ;   # was SpectroscopicProperty; both deprecated
     skos:prefLabel "Spectra"@en .
 
 <http://fairmat-nfdi.eu/taxonomy/SpinExchangeInteractions> a owl:Class ;
@@ -2771,3 +2771,6 @@ skos:historyNote a owl:AnnotationProperty .
 
 <http://fairmat-nfdi.eu/taxonomy/SpectroscopicProperty> owl:deprecated "true"^^xsd:boolean ;
     skos:historyNote "Removed 2026-10-27, restored as deprecated 2026-12-24. Reviewer: obsolete catch-all term."@en .
+
+<http://fairmat-nfdi.eu/taxonomy/Spectra> owl:deprecated "true"^^xsd:boolean ;
+    skos:historyNote "Deprecated 2026-12-24 together with its former parent SpectroscopicProperty."@en .

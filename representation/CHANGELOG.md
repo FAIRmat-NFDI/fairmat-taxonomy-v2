@@ -6,10 +6,16 @@ Newest first. Entries under **History** describe earlier states and are supersed
 
 - `main.ttl`: taxonomy + representation module + **140 bindings** from the reviewed HasRepresentation_Adhoc sheet, all mapped fully (30 rows remain unmapped, see the discussions below).
 - Representation types: Scalar, Vector, Tensor2, 1Dmap, Spectrum, TimeSeries, 2Dmap, 3Dmap, 4Dmap, **ElementList**.
-- Deprecated taxonomy classes: MagneticHysteresis, Photoluminescence, Grain, Morphology, ParticleShape, **SpectroscopicProperty** (Spectra stays re-parented to MaterialProperty).
+- Deprecated taxonomy classes: MagneticHysteresis, Photoluminescence, Grain, Morphology, ParticleShape, **SpectroscopicProperty**, **Spectra** (Spectra stays re-parented to MaterialProperty).
 - Scalar-or-tensor properties (13): two-IRI approach decided; IRIs not created yet (TBD).
 - Signal and axis carry `qudt:hasQuantityKind` (via `rep:HasComponentQuantityKind`); a taxonomy class gets the kinds of its signal and all axes (chain via `rep:HasComponent`).
 - Quantity kinds: 42 in the module (41 QUDT, 1 local `fqk:CryoscopicConstant`), 45 in the distinctness list of `main.ttl`.
+
+## Spectra deprecated, 2026-12-24
+
+The whole spectra branch is now deprecated: Spectra, SpectroscopicProperty's only former subclass, gets `owl:deprecated true` and a `skos:historyNote`. It keeps its IRI, label, comment and parent (MaterialProperty). Nothing refers to it (no subclass, no binding).
+
+Named-triple diff of `main.ttl`: 2 triples added (deprecated flag, history note), none removed.
 
 ## SpectroscopicProperty deprecated instead of removed, 2026-12-24
 
